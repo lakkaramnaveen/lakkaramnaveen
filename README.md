@@ -32,11 +32,6 @@ I support the power, cooling and hardware behind live data centers. Outside work
  
 ![Languages and tools](https://skillicons.dev/icons?i=java,spring,js,react,redux,angular,nodejs,express,html,css,python,c,tensorflow,docker,jenkins,git,aws,firebase,linux,bash,powershell,arduino&perline=11)
  
-## GitHub
- 
-![Naveen's GitHub stats](https://github-readme-stats.vercel.app/api?username=lakkaramnaveen&theme=buefy&show_icons=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lakkaramnaveen&layout=compact)
- 
 ## Connect
  
 [LinkedIn](https://www.linkedin.com/in/lakkaramnaveen/) · Some repos are private, and I'm happy to share access during interviews.
