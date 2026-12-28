@@ -1,27 +1,43 @@
-# Hi there, I'm Naveen Kumar Lakkaram 👋
-
-## I'm an Engineer!
-- 🔭 I’m currently working on ** Creating a platform for medium-scale businesses **!
-- ⚡ Fun fact: I love to hit the gym, mentor, read books, run marathons, hill-climbing, and cave-diving.
-- ⚡ Starting a new journey.
-- Building a startup.
-
-<br />
-
-### Languages and Tools:
-
-<p align="left">
-
-<a href="https://www.tensorflow.org/"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="Tensor Flow" width="40" height="40"/></a>
-<a href="https://www.docker.com/"><img src="https://www.vectorlogo.zone/logos/docker/docker-official.svg" alt="Docker" width="40" height="40"/></a>
-<a href="https://www.microsoft.com/en-us/power-platform/products/power-bi"><img src="https://www.vectorlogo.zone/logos/microsoft_powerbi/microsoft_powerbi-ar21.svg" alt="Power BI" width="40" height="40"/></a>
-<a href="https://angular.io" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
-
-<br />
-<br />
-
-[![Naveen's github stats](https://github-readme-stats.vercel.app/api?username=lakkaramnaveen&count_private=true&theme=buefy&show_icons=true)](https://github.com/lakkaramnaveen)
-</br>
-</br>
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lakkaramnaveen&layout=compact)](https://github.com/lakkaramnaveen/)
-
+# Hi, I'm Naveen Kumar Lakkaram 👋
+ 
+### Data Center Technician | Critical Power & Commissioning Support
+ 
+I support the power, cooling and hardware behind live data centers. Outside work, I build software for fun, mostly Java full stack.
+ 
+- 🏢 Data Center Technician at Hewlett Packard Enterprise
+- 🧠 Working on an independent brain-to-text research project based on Meta's Brain2Qwerty
+- 🎯 Built a pixel focus app for my Mac
+- 🎓 M.S. in Computer Science, B.Tech in Electrical, Electronics and Communications Engineering
+- ⚡ Fun fact: I love the gym, mentoring, reading, marathons, hill climbing and cave diving
+ 
+## 🔌 Data center skills
+ 
+| Area | What I work with |
+|---|---|
+| **Critical power** | 13.8 kV switchgear, 1 MW UPS and generator maintenance support |
+| **Cooling** | Chiller and CRAH maintenance support |
+| **Commissioning** | Reviewed and supported 20–40 MWh BESS and 13.8 kV work |
+| **Monitoring** | EPMS and BMS alarm triage, DCIM, NetBox |
+| **Hardware and cabling** | Servers, switches, PDUs, fiber, Cat6A, Layer 1 troubleshooting |
+| **Procedures** | SOPs, MOPs, RCAs, ServiceNow, Jira |
+| **Automation** | Python, Bash, PowerShell, SQL |
+ 
+**Certifications:** OSHA 10-Hour Construction · Oracle Cloud Infrastructure 2025 Foundations Associate
+ 
+## 💻 Development, for fun
+ 
+**Java full stack:** Java, Spring, JavaScript, React, Redux, Angular, Node.js, Express, Oracle
+ 
+**Also:** TensorFlow, Docker, Jenkins, AWS, Firebase, Power BI, Arduino, C
+ 
+![Languages and tools](https://skillicons.dev/icons?i=java,spring,js,react,redux,angular,nodejs,express,html,css,python,c,tensorflow,docker,jenkins,git,aws,firebase,linux,bash,powershell,arduino&perline=11)
+ 
+## 📊 GitHub
+ 
+![Naveen's GitHub stats](https://github-readme-stats.vercel.app/api?username=lakkaramnaveen&theme=buefy&show_icons=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lakkaramnaveen&layout=compact)
+ 
+## 📫 Connect
+ 
+[LinkedIn](https://www.linkedin.com/in/lakkaramnaveen/) · Some repos are private, and I'm happy to share access during interviews.
+ 
